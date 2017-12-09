@@ -2,5 +2,5 @@
 
 メニューからFile -> Connect を選択し、繋ぎたいサービスを選びます。
 
-![file menu](../img/file.png)
+![file menu](img/file.png)
 
