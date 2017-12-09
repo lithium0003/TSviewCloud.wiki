@@ -1,4 +1,4 @@
-# TSviewCloud (TS viewer for Cloud Drive) 操作方法
+# TSviewCloud 操作方法
 
 ![main screen shot](img/main.png)
 
